@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroViva - Sustentável e Forte</title>
+    <style>
+        /* Configurações Gerais e Resets */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a; /* Fundo grafite escuro para destacar as cores */
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+
+        /* Cores em Gradiente para o Texto */
+        .texto-gradiente {
+            background: linear-gradient(135deg, #00E676, #FFD600, #FF6D00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Cabeçalho / Menu */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background-color: rgba(15, 23, 42, 0.9);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid #00E676;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #f8fafc;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #00E676;
+        }
+
+        /* Seção Principal (Hero) */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: radial-gradient(circle at center, rgba(0,230,118,0.1) 0%, rgba(15,23,42,1) 70%);
+            margin-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+            color: #94a3b8;
+        }
+
+        .btn-principal {
+            background: linear-gradient(90deg, #00E676, #FF6D00);
+            color: #fff;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+        }
+
+        .btn-principal:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(0, 230, 118, 0.5);
+        }
+
+        /* Seção de Pilares (Cards Coloridos) */
+        .pilares {
+            padding: 80px 5%;
+            text-align: center;
+        }
+
+        .pilares h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+
+        .container-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 40px 30px;
+            border-radius: 20px;
+            transition: transform 0.3s, border-color 0.3s;
+            border: 3px solid transparent;
+            cursor: pointer;
+        }
+
+        /* Cores dinâmicas para cada card no foco/hover */
+        .card-verde:hover {
+            border-color: #00E676;
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 230, 118, 0.2);
+        }
+
+        .card-laranja:hover {
+            border-color: #FF6D00;
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(255, 109, 0, 0.2);
+        }
+
+        .card-azul:hover {
+            border-color: #00B0FF;
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 176, 255, 0.2);
+        }
+
+        .card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+        }
+
+        .card-verde h3 { color: #00E676; }
+        .card-laranja h3 { color: #FF6D00; }
+        .card-azul h3 { color: #00B0FF; }
+
+        .card p {
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #090d16;
+            text-align: center;
+            padding: 30px;
+            font-size: 0.9rem;
+            color: #64748b;
+            border-top: 1px solid #1e293b;
+        }
+
+        /* Responsividade para telas menores */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.3rem; }
+            nav { display: none; } /* Oculta menu simples no mobile */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Agro<span style="color: #00E676;">Viva</span></div>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#pilares">Sustentabilidade</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h1 class="texto-gradiente">O Agro Forte Conecta Tecnologia e Natureza</h1>
+        <p>Descubra como a produção em larga escala e o respeito ao meio ambiente caminham juntos para nutrir o planeta de forma inteligente.</p>
+        <a href="#pilares" class="btn-principal">Conhecer Soluções</a>
+    </section>
+
+    <section class="pilares" id="pilares">
+        <h2>Nossos Pilares <span class="texto-gradiente">Sustentáveis</span></h2>
+        
+        <div class="container-cards">
+            <div class="card card-verde">
+                <h3>Energia Limpa</h3>
+                <p>Fazendas autossuficientes utilizando captação solar avançada e biomassa para zerar a emissão de carbono.</p>
+            </div>
+
+            <div class="card card-laranja">
+                <h3>Lavoura Inteligente</h3>
+                <p>Monitoramento via satélite e drones que otimizam o uso de recursos, garantindo safras recordes e sem desperdício.</p>
+            </div>
+
+            <div class="card card-azul">
+                <h3>Preservação Hídrica</h3>
+                <p>Sistemas de irrigação gota a gota automatizados que reduzem o consumo de água em até 40% com máxima eficiência.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroViva - Tecnologia que Alimenta, Consciência que Preserva.</p>
+    </footer>
+
+</body>
+</html>
